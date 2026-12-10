@@ -19,9 +19,9 @@ def create_sample_data():
     
     # 1. 배수등급_춘천.csv 샘플링 (14MB -> 약 1MB)
     try:
-        if os.path.exists('배수등급_춘천.csv'):
+        if os.path.exists('data/배수등급_춘천.csv'):
             print("📊 배수등급_춘천.csv 샘플링 중...")
-            df_drainage = pd.read_csv('배수등급_춘천.csv')
+            df_drainage = pd.read_csv('data/배수등급_춘천.csv')
             
             # 데이터 크기 확인
             print(f"   원본 크기: {df_drainage.shape}")
@@ -41,9 +41,9 @@ def create_sample_data():
     
     # 2. joined_gdf.csv 샘플링 (11MB -> 약 1MB)
     try:
-        if os.path.exists('joined_gdf.csv'):
+        if os.path.exists('data/joined_gdf.csv'):
             print("📊 joined_gdf.csv 샘플링 중...")
-            df_joined = pd.read_csv('joined_gdf.csv')
+            df_joined = pd.read_csv('data/joined_gdf.csv')
             
             print(f"   원본 크기: {df_joined.shape}")
             
@@ -62,9 +62,9 @@ def create_sample_data():
     
     # 3. build_pop_df_0901.csv 샘플링 (12MB -> 약 1MB)
     try:
-        if os.path.exists('build_pop_df_0901.csv'):
+        if os.path.exists('data/build_pop_df_0901.csv'):
             print("📊 build_pop_df_0901.csv 샘플링 중...")
-            df_pop = pd.read_csv('build_pop_df_0901.csv')
+            df_pop = pd.read_csv('data/build_pop_df_0901.csv')
             
             print(f"   원본 크기: {df_pop.shape}")
             
@@ -83,17 +83,17 @@ def create_sample_data():
     
     # 4. 중복 데이터 정리
     try:
-        if os.path.exists('df_total_0910.csv') and os.path.exists('df_total_0910_.csv'):
+        if os.path.exists('data/df_total_0910.csv') and os.path.exists('df_total_0910_.csv'):
             print("📊 중복 데이터 정리 중...")
             
             # 더 작은 파일을 메인으로 사용
-            if os.path.getsize('df_total_0910.csv') <= os.path.getsize('df_total_0910_.csv'):
-                os.rename('df_total_0910.csv', 'df_total_main.csv')
+            if os.path.getsize('data/df_total_0910.csv') <= os.path.getsize('df_total_0910_.csv'):
+                os.rename('data/df_total_0910.csv', 'df_total_main.csv')
                 os.remove('df_total_0910_.csv')
                 print("   df_total_0910.csv를 df_total_main.csv로 변경")
             else:
                 os.rename('df_total_0910_.csv', 'df_total_main.csv')
-                os.remove('df_total_0910.csv')
+                os.remove('data/df_total_0910.csv')
                 print("   df_total_0910_.csv를 df_total_main.csv로 변경")
         else:
             print("   ⚠️ 중복 데이터 파일이 없습니다.")
