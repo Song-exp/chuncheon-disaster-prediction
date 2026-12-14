@@ -59,6 +59,6 @@ jupyter notebook notebooks/
 
 ## 데이터 & 라이선스
 - 공간정보: [브이월드 국토정보](https://www.vworld.kr) — 토양 배수등급, 토양 경사도, 표고점
-- 불투수율: [환경공간정보서비스](https://egis.me.go.kr/intro/land.do) 토지피복도
+- 불투수율: [환경공간정보서비스](https://egis.mcee.go.kr/intro/land.do) 토지피복도
 - 재해대응 인프라 위치, 산사태 위험도, 극한강우 전망: 공공데이터
 - 위 공개 데이터를 격자 단위로 가공한 CSV(`data/`)는 저장소에 포함하지 않는다. 노트북은 출력을 비운 상태로 둔다.
