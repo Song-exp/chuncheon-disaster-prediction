@@ -44,7 +44,7 @@ Python · geopandas · shapely · PySAL(esda, libpysal) · scikit-learn · matpl
 ├── notebooks/
 │   ├── 01_infra_grid_features.ipynb   # 인프라·지형 데이터 → 격자 피처
 │   └── 02_lisa_clustering.ipynb       # LISA 군집 · 교차분석 · 강우 필터
-├── data/                              # 격자 단위 가공 데이터 (CSV)
+├── data/                              # 격자 단위 가공 데이터 (CSV, 저장소 미포함)
 ├── scripts/create_sample_data.py      # 대용량 CSV에서 샘플 추출
 ├── docs/images/                       # README 그림
 └── requirements.txt
@@ -61,4 +61,4 @@ jupyter notebook notebooks/
 - 공간정보: [브이월드 국토정보](https://www.vworld.kr) — 토양 배수등급, 토양 경사도, 표고점
 - 불투수율: [환경공간정보서비스](https://egis.me.go.kr/intro/land.do) 토지피복도
 - 재해대응 인프라 위치, 산사태 위험도, 극한강우 전망: 공공데이터
-- `data/`의 CSV는 위 공개 데이터를 격자 단위로 가공한 결과다.
+- 위 공개 데이터를 격자 단위로 가공한 CSV(`data/`)는 저장소에 포함하지 않는다. 노트북은 출력을 비운 상태로 둔다.

@@ -1,0 +1,3 @@
+# 가공 데이터는 저장소에 올리지 않는다
+data/*.csv
+.ipynb_checkpoints/
